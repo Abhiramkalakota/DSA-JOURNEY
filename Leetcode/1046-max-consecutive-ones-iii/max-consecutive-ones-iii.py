@@ -6,7 +6,7 @@ class Solution(object):
         :rtype: int
         """
         left=0
-        length=0
+        count=0
         zeroes=0
         max_count=0
         for right in range (len(nums)):
@@ -16,6 +16,6 @@ class Solution(object):
                 if nums[left]==0:
                     zeroes-=1
                 left+=1
-            length=right-left+1
-            max_count=max(max_count,length)
+            count=right-left+1
+            max_count=max(max_count,count)
         return max_count
