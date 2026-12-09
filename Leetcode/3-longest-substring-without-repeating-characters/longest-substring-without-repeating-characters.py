@@ -14,7 +14,6 @@ class Solution(object):
             elif i in a:
                 del a[:a.index(i)+1]
                 a.append(i)
-            #max1=max(max1,len(a))
         return max1
 
 
