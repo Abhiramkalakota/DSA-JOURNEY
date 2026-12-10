@@ -4,14 +4,15 @@ class Solution(object):
         :type height: List[int]
         :rtype: int
         """
-        left = 0
-        right = len(height) - 1
-        ans = 0
-        while left < right:
-            area = min(height[left], height[right]) * (right - left)
-            ans = max(ans, area)
-            if height[left] < height[right]:
-                left += 1
+        left=0
+        right=len(height)-1
+        area=0
+        max_area=0
+        while left<right:
+            area=min(height[left],height[right])*(right-left)
+            max_area=max(area,max_area)
+            if height[left]<=height[right]:
+                left+=1
             else:
-                right -= 1
-        return ans
+                right-=1
+        return max_area
