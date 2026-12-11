@@ -1,9 +1,5 @@
-class Solution(object):
-    def isPalindrome(self, s):
-        """
-        :type s: str
-        :rtype: bool
-        """
+class Solution:
+    def isPalindrome(self, s: str) -> bool:
         s=s.lower()
         low=0
         high=len(s)-1
@@ -18,6 +14,3 @@ class Solution(object):
             else:
                 return False
         return True
-
-            
-        
