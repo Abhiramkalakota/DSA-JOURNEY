@@ -5,7 +5,6 @@ class Solution:
             low=0
             num=0
             special=0
-            prev=""
             for i in range(len(password)):
                 if password[i].isupper():
                     up+=1
